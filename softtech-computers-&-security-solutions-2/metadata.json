@@ -1,0 +1,6 @@
+{
+  "name": "Softtech Computers & Security Solutions",
+  "description": "Reliable Computer Repair, CCTV Installation, AMC and IT Support in Cooch Behar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
